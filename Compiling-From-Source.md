@@ -1,7 +1,7 @@
 ## Prerequisites
 - [.NET SDK][Dotnet] 7.0 or higher
 - Install [Git] or download this repository [manually][RepoClone].
-- If you are on Linux, you'll also need [fontconfig][Fontconfig].
+- If you are on Linux, you'll also need [fontconfig][Fontconfig] as Avalonia depends on it.
 
 ## Steps
 - Download this repository.
