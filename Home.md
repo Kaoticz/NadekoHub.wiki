@@ -4,7 +4,7 @@ Navigate through the articles by using the sidebar on the right. ->
 
 ## What is NadekoHub?
 
-NadekoHub is a desktop application designed to manage instances of the [NadekoBot][NadekoWebsite] Discord bot. It aims to replace the official version called [NadekoUpdater][NadekoWinDocs], which is very old, works exclusively on Windows, requires administrative privileges, and is closed-source. NadekoHub addresses these issues while also expanding the feature set that NadekoUpdater provides. Here is a comprehensive comparison between the two:
+NadekoHub is a desktop application designed to manage instances of the [NadekoBot][NadekoWebsite] Discord bot. It aims to replace the official solution called [NadekoUpdater][NadekoWinDocs], which is very old, works exclusively on Windows, requires administrative privileges, and is closed-source. NadekoHub addresses these issues while also expanding the feature set that NadekoUpdater provides. Here is a comprehensive comparison between the two:
 
 | Feature                                                       | NadekoHub  | NadekoUpdater |
 |:--------------------------------------------------------------|:-----------|:--------------|
