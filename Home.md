@@ -26,7 +26,7 @@ NadekoHub is a desktop application designed to manage instances of the [NadekoBo
 
 In simple terms, NadekoHub downloads the instance of NadekoBot appropriate for your operating system and architecture straight from [Nadeko's official releases][NadekoReleases] page. It then decompresses and moves the files to their final directory, where the bot can be executed.
 
-The same goes for the dependencies, [yt-dlp][YtdlpReleases] and ffmpeg (for [Windows][FfmpegWinReleases], [Linux][FfmpegLinuxReleases], and [MacOS][FfmpegOsxReleases]). Redis is not included because it is only required for bots that are large enough to be [sharded][DiscordSharding], which is not a common use-case and would be [better handled by the user][RedisInstall], since sharding would require user intervention anyway.
+The same goes for the dependencies, [yt-dlp][YtdlpReleases] and ffmpeg (for [Windows][FfmpegWinReleases], [Linux][FfmpegLinuxReleases], and [macOS][FfmpegOsxReleases]). Redis is not included because it is only required for bots that are large enough to be [sharded][DiscordSharding], which is not a common use-case and would be [better handled by the user][RedisInstall], since sharding would require user intervention anyway.
 
 NadekoHub also creates a settings file to keep track of the bot instances and user preferences.  
 To learn more, please [click here][ConfigPage].
@@ -34,7 +34,7 @@ To learn more, please [click here][ConfigPage].
 ## Where can I download NadekoHub?
 
 From the official [releases page][NadekoHubReleases].  
-Versions for Windows, Linux, and MacOS are provided for both x64 and arm64 architectures.
+Versions for Windows, Linux, and macOS are provided for both x64 and arm64 architectures.
 
 ## What do I do if I encounter issues?
 

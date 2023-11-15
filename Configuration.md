@@ -3,7 +3,7 @@
 NadekoHub saves user preferences and metadata about bot instances in a file called `config.json`. This file is often located at:
 - `C:\Users\username\AppData\Roaming\NadekoHub` on Windows.
 - `/home/username/.config/NadekoHub` on Linux.
-- `/Users/username/NadekoHub` on MacOS.
+- `/Users/username/NadekoHub` on macOS.
 
 Dependencies will also be stored in the same location.
 
