@@ -30,7 +30,7 @@ When NadekoHub is executed for the first time, it creates a `config.json` file w
 
 Out of these, only `AutomaticUpdates` is not configurable from the UI. If you don't want NadekoHub to update itself, set the value for `AutomaticUpdates` to `false`.
 
-The initial values for `BotsDirectoryUri`, `BotsBackupDirectoryUri`, and `LogsDirectoryUri` will vary according to the operational system you're using.
+The initial values for `BotsDirectoryUri`, `BotsBackupDirectoryUri`, and `LogsDirectoryUri` will vary according to the operating system you're using.
 
 ## Automatic Updates
 
